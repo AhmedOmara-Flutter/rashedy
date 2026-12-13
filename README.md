@@ -6,7 +6,7 @@ The customer app is published here as a signed Android release: [v1.0.0](https:/
 
 ## The two sides
 
-**Customer app** — [elrasheedy-resturant](https://github.com/AhmedOmara-Flutter/elrasheedy-resturant)
+**Customer app**
 
 - Menu by category, product details, search and filters
 - Offers: flash offers, bundle offers and coupons
@@ -17,7 +17,7 @@ The customer app is published here as a signed Android release: [v1.0.0](https:/
 - Push notifications
 - Arabic and English
 
-**Restaurant dashboard** — [elrasheedy-dashboard](https://github.com/AhmedOmara-Flutter/elrasheedy-dashboard)
+**Restaurant dashboard**
 
 - Orders: incoming orders, order details, order review, cart status
 - Products: add, edit, categories, my products
@@ -36,10 +36,3 @@ Flutter and Dart, BLoC/Cubit for state management, get_it for dependency injecti
 1. Open the [v1.0.0 release](https://github.com/AhmedOmara-Flutter/rashedy/releases/tag/v1.0.0).
 2. Download `app-release.apk` from the Assets section.
 3. Install it on an Android phone. If the phone blocks the install, allow installing from unknown sources and try again.
-
-## Source code
-
-This repository holds the release build. The source is in two repositories:
-
-- [elrasheedy-resturant](https://github.com/AhmedOmara-Flutter/elrasheedy-resturant) — the customer app.
-- [elrasheedy-dashboard](https://github.com/AhmedOmara-Flutter/elrasheedy-dashboard) — the restaurant dashboard.
