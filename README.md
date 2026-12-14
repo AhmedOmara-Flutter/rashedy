@@ -53,7 +53,11 @@ Android app, signed release build. Open the release page, download `app-release.
 ## Screenshots
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/bc97f839-d4ef-42b2-9e2b-deebe40f1a4b" alt="Rashedy customer app home screen" width="300">
+  <img src="https://github.com/user-attachments/assets/bcfb556b-687d-41f0-a9fa-91151155d74e" alt="Rashedy customer app home screen" width="300">
 </p>
 
 <p align="center"><em>The customer app, home screen.</em></p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bebde2fa-6299-4a91-b7a7-84ce67022ad2" alt="Rashedy customer app, recorded" width="300">
+</p>
