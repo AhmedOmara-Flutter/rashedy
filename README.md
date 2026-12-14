@@ -52,4 +52,8 @@ Android app, signed release build. Open the release page, download `app-release.
 
 ## Screenshots
 
-Screenshots of the customer app and the dashboard are coming and will be added here shortly. The app itself is ready to install from the release above.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bc97f839-d4ef-42b2-9e2b-deebe40f1a4b" alt="Rashedy customer app home screen" width="300">
+</p>
+
+<p align="center"><em>The customer app, home screen.</em></p>
