@@ -1,26 +1,35 @@
-# Rashedy — Restaurant Ordering System
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e5bc2eaa-4ee5-4ac9-ba28-ce3c74039c92" alt="Rashedy" width="190">
+</p>
 
-A two-sided ordering system built for a restaurant client in Egypt. Customers order from a Flutter app; the restaurant runs the whole operation from a separate Flutter dashboard.
+<h1 align="center">Rashedy — Restaurant Ordering System</h1>
 
-The customer app is published here as a signed Android release: [v1.0.0](https://github.com/AhmedOmara-Flutter/rashedy/releases/tag/v1.0.0) (`app-release.apk`, 49 MB).
+<p align="center">A two-sided ordering system for a restaurant client in Egypt: a customer app for ordering, and the dashboard that runs the restaurant.</p>
+
+<p align="center">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
+  <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white">
+</p>
 
 ## The two sides
 
-**Customer app**
+### Customer app
 
 - Menu by category, product details, search and filters
 - Offers: flash offers, bundle offers and coupons
-- Cart, checkout, and delivery address selection on a map
+- Cart, checkout and delivery address selection on a map
 - Order review and order tracking
 - Favorites, reviews and ratings
 - Restaurant open/closed status
 - Push notifications
 - Arabic and English
 
-**Restaurant dashboard**
+### Restaurant dashboard
 
 - Orders: incoming orders, order details, order review, cart status
-- Products: add, edit, categories, my products
+- Products: add, edit, categories and my products
 - Coupons, offers, flash offers and bundle offers
 - Clients list and customer statistics
 - Push notifications to all customers or to a single customer
@@ -33,6 +42,14 @@ Flutter and Dart, BLoC/Cubit for state management, get_it for dependency injecti
 
 ## Install the app
 
-1. Open the [v1.0.0 release](https://github.com/AhmedOmara-Flutter/rashedy/releases/tag/v1.0.0).
-2. Download `app-release.apk` from the Assets section.
-3. Install it on an Android phone. If the phone blocks the install, allow installing from unknown sources and try again.
+<p align="center">
+  <a href="https://github.com/AhmedOmara-Flutter/rashedy/releases/tag/v1.0.0">
+    <strong>Download v1.0.0 — app-release.apk (49 MB)</strong>
+  </a>
+</p>
+
+Android app, signed release build. Open the release page, download `app-release.apk`, open it on the phone, and if Android blocks the install, allow installing from unknown sources and try again.
+
+## Screenshots
+
+Screenshots of the customer app and the dashboard are coming and will be added here shortly. The app itself is ready to install from the release above.
