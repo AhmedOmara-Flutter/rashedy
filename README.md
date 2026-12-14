@@ -61,3 +61,5 @@ Android app, signed release build. Open the release page, download `app-release.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/bebde2fa-6299-4a91-b7a7-84ce67022ad2" alt="Rashedy customer app, recorded" width="300">
 </p>
+
+<p align="center"><em>The same screen, recorded: it scrolls down to the combo offer.</em></p>
